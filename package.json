@@ -1,0 +1,11 @@
+{
+  "name": "u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Writes one line to /output/entry.txt: a funny, believable one-line prediction about ordinary life in 2030.",
+  "license": "MIT",
+  "scripts": {
+    "entry": "MAKEFUN_OUTPUT_DIR=out node main.ts"
+  }
+}
